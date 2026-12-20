@@ -83,6 +83,7 @@ The global startup launchpad and ecosystem directory sector is estimated at **$1
 | **[Fazier](https://fazier.com/)** | $20K | Free / $29-$49 | Requires site badge; 30-day wait. | Daily product launch leaderboards for apps, SaaS, and AI tools. |
 | **[SitePatent](https://sitepatent.com/)** | $15K | Free / $19 | Requires site badge; 7-day wait. | Directory of startups and tools by category and tech stack. |
 | **[Uneed](https://uneed.best/)** | $10K | Free / $29.99 | 1 post/day; 3 votes/day. | Modern tool for SaaS discovery. |
+| **[CodeTrendy](https://codetrendy.com/)** | Not disclosed | Free / $21 one-time | Free route needs a site badge; 30+ day wait. | Directory where builders list and discover new startups, dev tools and online products. |
 
 ---
 
